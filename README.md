@@ -12,6 +12,14 @@ Every name in a family tree represents a life lived.
 
 Heritage Explorer exists to help transform names, dates, and relationships into a richer understanding of the people behind them. By combining trusted genealogical data with historical research, interactive visualization, and responsible AI assistance, Heritage Explorer encourages users to explore, appreciate, and preserve the lives and stories of previous generations.
 
+## Core Principles
+
+- Discover family history through exploration and visualization.
+- Respect FamilySearch as the authoritative source of genealogical data.
+- Clearly distinguish documented facts from AI-generated summaries and historical context.
+- Encourage users to verify information through original records and sources.
+- Preserve family stories for future generations.
+
 ## Planned Features
 
 - AI-assisted family history summaries
