@@ -2,17 +2,15 @@
 
 **Discover the lives behind the branches.**
 
-AI-assisted genealogy analysis and historical lineage exploration powered by trusted family history data.
+Heritage Explorer is an AI-assisted genealogy analysis platform that helps individuals and families discover, understand, and preserve their family history through visualization, historical context, and intelligent exploration.
 
-Heritage Explorer is an AI-assisted genealogy analysis platform designed to help individuals and families better understand their ancestry through visualization, historical context, and intelligent exploration.
+Rather than replacing traditional genealogy software, Heritage Explorer complements trusted genealogy platforms by helping users uncover meaningful relationships, migration patterns, historical context, and family stories within their existing family tree.
 
-Rather than replacing traditional genealogy software, Heritage Explorer complements trusted genealogy platforms by helping users discover meaningful patterns, historical connections, migration trends, and family stories hidden within their existing family tree.
-
-## Vision
+## Our Vision
 
 Every name in a family tree represents a life lived.
 
-Heritage Explorer helps transform names, dates, and relationships into meaningful historical narratives that preserve family heritage for future generations.
+Heritage Explorer exists to help transform names, dates, and relationships into a richer understanding of the people behind them. By combining trusted genealogical data with historical research, interactive visualization, and responsible AI assistance, Heritage Explorer encourages users to explore, appreciate, and preserve the lives and stories of previous generations.
 
 ## Planned Features
 
@@ -20,17 +18,20 @@ Heritage Explorer helps transform names, dates, and relationships into meaningfu
 - Interactive ancestor and descendant exploration
 - Historical timeline generation
 - Geographic migration visualization
-- Relationship discovery
+- Relationship discovery and kinship analysis
 - Pedigree collapse analysis
 - Historical event correlation
 - Family branch analytics
 - Research report generation
+- Interactive maps and lineage visualization
 
 ## FamilySearch Integration
 
-Heritage Explorer is designed to integrate with FamilySearch using approved APIs while respecting FamilySearch as the authoritative source of genealogical information.
+Heritage Explorer is designed to integrate with FamilySearch using approved APIs while recognizing FamilySearch as the authoritative source for genealogical data.
 
-AI is used only to assist with interpretation, summarization, visualization, and historical context. It does not independently modify genealogical records or create authoritative genealogical conclusions.
+The application is intended primarily as a discovery, visualization, and analysis platform. AI is used to summarize information, explain relationships, generate historical context, identify patterns, and assist users in exploring their family history.
+
+AI does not independently modify FamilySearch records, generate authoritative genealogical conclusions, or replace source documentation. Users are always encouraged to review original records and sources within FamilySearch.
 
 ## Status
 
